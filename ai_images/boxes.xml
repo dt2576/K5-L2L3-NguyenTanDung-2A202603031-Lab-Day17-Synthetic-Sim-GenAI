@@ -1,0 +1,1059 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <name>Day17-ai-images</name>
+    </task>
+  </meta>
+  <image id="0" name="G1-1.png" width="2688" height="1512">
+    <box label="bus" occluded="0" z_order="0" xtl="1432.08" ytl="513.23" xbr="1878.99" ybr="938.48">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1655.53" ytl="775.55" xbr="1787.65" ybr="1011.8">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1918.14" ytl="721.78" xbr="1988.27" ybr="928.71">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1140.12" ytl="728.3" xbr="1195.57" ybr="839.09">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1344.0" ytl="726.67" xbr="1392.93" ybr="840.72">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="1" name="G1-2.png" width="2688" height="1512">
+    <box label="bus" occluded="0" z_order="0" xtl="1388.04" ytl="470.87" xbr="1906.72" ybr="953.15">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1658.8" ytl="769.03" xbr="1823.53" ybr="1060.68">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1901.83" ytl="721.78" xbr="1955.65" ybr="922.19">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1125.44" ytl="726.67" xbr="1176.0" ybr="840.72">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1317.9" ytl="726.67" xbr="1370.1" ybr="843.98">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="2" name="G1-3.png" width="2688" height="1512">
+    <box label="bus" occluded="0" z_order="0" xtl="1412.5" ytl="374.74" xbr="2022.52" ybr="990.62">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1701.2" ytl="767.41" xbr="1867.57" ybr="1107.93">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1999.69" ytl="702.23" xbr="2051.88" ybr="953.15">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1159.69" ytl="726.67" xbr="1211.88" ybr="845.61">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1335.84" ytl="725.04" xbr="1389.67" ybr="847.24">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="3" name="G1-4.png" width="2688" height="1512">
+    <box label="bus" occluded="0" z_order="0" xtl="486.06" ytl="474.13" xbr="1154.8" ybr="1031.35">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="575.77" ytl="816.28" xbr="753.55" ybr="1153.55">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="411.03" ytl="757.63" xbr="504.0" ybr="1000.4">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1228.19" ytl="765.78" xbr="1280.39" ybr="866.79">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1404.35" ytl="764.15" xbr="1458.17" ybr="866.79">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="4" name="G1-5.png" width="2688" height="1512">
+    <box label="bus" occluded="0" z_order="0" xtl="1463.07" ytl="371.48" xbr="2156.27" ybr="1002.03">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1831.69" ytl="786.96" xbr="2012.74" ybr="1140.52">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="2148.12" ytl="685.94" xbr="2241.09" ybr="987.36">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1149.9" ytl="718.53" xbr="1206.99" ybr="839.09">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1347.26" ytl="716.9" xbr="1404.35" ybr="840.72">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="5" name="G2-1.png" width="2688" height="1512">
+    <box label="bus" occluded="0" z_order="0" xtl="960.7" ytl="617.51" xbr="1288.54" ybr="901.01">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1264.08" ytl="716.9" xbr="1410.87" ybr="1070.46">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1432.08" ytl="739.71" xbr="1608.23" ybr="920.56">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1635.96" ytl="751.11" xbr="1807.22" ybr="925.45">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1924.66" ytl="739.71" xbr="2448.23" ybr="1010.17">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="872.62" ytl="712.01" xbr="952.54" ybr="866.79">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1786.02" ytl="725.04" xbr="1908.35" ybr="943.37">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="2068.19" ytl="738.08" xbr="2307.96" ybr="1059.05">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="6" name="G2-2.png" width="2688" height="1512">
+    <box label="bus" occluded="0" z_order="0" xtl="1652.27" ytl="576.78" xbr="2303.07" ybr="995.51">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="991.69" ytl="765.78" xbr="1185.79" ybr="1138.89">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1127.07" ytl="778.81" xbr="1296.7" ybr="941.74">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1342.37" ytl="777.18" xbr="1505.48" ybr="945.0">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="1513.63" ytl="777.18" xbr="1644.12" ybr="928.71">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="890.56" ytl="786.96" xbr="994.95" ybr="1000.4">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1570.72" ytl="777.18" xbr="1655.53" ybr="977.59">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="2435.18" ytl="778.81" xbr="2531.42" ybr="1002.03">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="7" name="G2-3.png" width="2688" height="1512">
+    <box label="bus" occluded="0" z_order="0" xtl="1658.8" ytl="519.75" xbr="2224.78" ybr="886.34">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="513.79" ytl="708.75" xbr="714.41" ybr="915.67">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="704.62" ytl="712.01" xbr="853.05" ybr="902.64">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="835.11" ytl="712.01" xbr="1003.11" ybr="918.93">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1024.31" ytl="710.38" xbr="1166.21" ybr="897.75">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="1156.43" ytl="707.12" xbr="1270.6" ybr="868.42">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1286.91" ytl="685.94" xbr="1469.59" ybr="845.61">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="0.0" ytl="708.75" xbr="128.85" ybr="995.51">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="419.18" ytl="712.01" xbr="572.5" ybr="988.99">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="857.94" ytl="630.54" xbr="1100.97" ybr="1101.41">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1476.12" ytl="708.75" xbr="1569.09" ybr="914.04">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1580.5" ytl="708.75" xbr="1668.58" ybr="936.85">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="8" name="G2-4.png" width="2688" height="1512">
+    <box label="bus" occluded="0" z_order="0" xtl="864.47" ytl="645.21" xbr="1200.47" ybr="945.0">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="605.13" ytl="798.36" xbr="887.3" ybr="951.52">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1206.99" ytl="785.33" xbr="1358.68" ybr="943.37">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1425.55" ytl="778.81" xbr="1565.83" ybr="938.48">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1551.15" ytl="785.33" xbr="1709.36" ybr="923.82">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1719.15" ytl="786.96" xbr="1921.4" ybr="938.48">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="910.14" ytl="775.55" xbr="1086.29" ybr="1111.19">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="34.25" ytl="777.18" xbr="260.97" ybr="1093.27">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1616.39" ytl="778.81" xbr="1712.62" ybr="962.92">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1909.98" ytl="777.18" xbr="2017.63" ybr="1005.28">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="2201.94" ytl="775.55" xbr="2360.16" ybr="1029.72">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="2482.49" ytl="773.92" xbr="2688.0" ybr="1164.96">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+  </image>
+  <image id="9" name="G2-5.png" width="2688" height="1512">
+    <box label="bus" occluded="0" z_order="0" xtl="1658.8" ytl="519.75" xbr="2224.78" ybr="886.34">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="513.79" ytl="708.75" xbr="714.41" ybr="915.67">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="704.62" ytl="712.01" xbr="853.05" ybr="902.64">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="835.11" ytl="712.01" xbr="1003.11" ybr="918.93">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1024.31" ytl="710.38" xbr="1166.21" ybr="897.75">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="1156.43" ytl="707.12" xbr="1270.6" ybr="868.42">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1286.91" ytl="685.94" xbr="1469.59" ybr="845.61">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="0.0" ytl="708.75" xbr="128.85" ybr="995.51">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="419.18" ytl="712.01" xbr="572.5" ybr="988.99">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="857.94" ytl="630.54" xbr="1100.97" ybr="1101.41">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1476.12" ytl="708.75" xbr="1569.09" ybr="914.04">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1580.5" ytl="708.75" xbr="1668.58" ybr="936.85">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="10" name="G3-1.png" width="2688" height="1512">
+    <box label="car" occluded="0" z_order="0" xtl="0.0" ytl="837.47" xbr="397.98" ybr="1318.11">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="941.13" ytl="826.06" xbr="1210.25" ybr="1062.31">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="1167.84" ytl="777.18" xbr="1321.17" ybr="964.55">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1432.08" ytl="782.07" xbr="1655.53" ybr="953.15">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1231.46" ytl="817.91" xbr="1335.84" ybr="1067.2">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1482.64" ytl="822.8" xbr="1565.83" ybr="1005.28">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1298.33" ytl="778.81" xbr="1374.99" ybr="922.19">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1347.26" ytl="778.81" xbr="1412.5" ybr="920.56">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="11" name="G3-2.png" width="2688" height="1512">
+    <box label="car" occluded="0" z_order="0" xtl="0.0" ytl="816.28" xbr="544.78" ybr="1344.18">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="579.03" ytl="791.84" xbr="1040.62" ybr="1173.1">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="946.02" ytl="791.84" xbr="1158.06" ybr="1059.05">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="1404.35" ytl="785.33" xbr="1595.18" ybr="979.22">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1573.98" ytl="785.33" xbr="2100.82" ybr="1160.07">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1159.69" ytl="809.77" xbr="1233.09" ybr="1018.32">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1236.35" ytl="809.77" xbr="1314.64" ybr="1019.95">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1342.37" ytl="799.99" xbr="1422.29" ybr="995.51">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1441.86" ytl="803.25" xbr="1515.26" ybr="1006.91">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="12" name="G3-3.png" width="2688" height="1512">
+    <box label="car" occluded="0" z_order="0" xtl="884.04" ytl="760.89" xbr="1149.9" ybr="990.62">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="1099.34" ytl="751.11" xbr="1218.41" ybr="930.34">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="1415.77" ytl="749.48" xbr="1562.56" ybr="931.97">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1490.8" ytl="757.63" xbr="1786.02" ybr="993.88">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1140.12" ytl="765.78" xbr="1242.87" ybr="961.29">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1236.35" ytl="762.52" xbr="1296.7" ybr="894.49">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1296.7" ytl="762.52" xbr="1344.0" ybr="894.49">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1344.0" ytl="760.89" xbr="1409.24" ybr="901.01">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="13" name="G3-4.png" width="2688" height="1512">
+    <box label="car" occluded="0" z_order="0" xtl="0.0" ytl="733.19" xbr="603.5" ybr="1316.48">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="795.96" ytl="773.92" xbr="1109.13" ybr="993.88">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="1003.11" ytl="734.82" xbr="1208.62" ybr="962.92">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="1456.54" ytl="736.45" xbr="1596.82" ybr="940.11">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1542.99" ytl="765.78" xbr="1849.63" ybr="993.88">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1172.74" ytl="762.52" xbr="1260.82" ybr="945.0">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1402.72" ytl="762.52" xbr="1484.27" ybr="951.52">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1308.12" ytl="751.11" xbr="1388.04" ybr="904.27">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="14" name="G3-5.png" width="2688" height="1512">
+    <box label="car" occluded="0" z_order="0" xtl="1027.57" ytl="721.78" xbr="1255.92" ybr="992.25">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="955.81" ytl="756.0" xbr="1200.47" ybr="995.51">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1391.3" ytl="718.53" xbr="1582.14" ybr="995.51">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1557.67" ytl="754.37" xbr="1875.73" ybr="998.77">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="774.76" ytl="764.15" xbr="864.47" ybr="961.29">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="963.96" ytl="741.34" xbr="1094.45" ybr="1034.61">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1419.03" ytl="736.45" xbr="1508.74" ybr="987.36">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1874.1" ytl="736.45" xbr="1937.71" ybr="904.27">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1288.54" ytl="744.59" xbr="1370.1" ybr="909.16">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="15" name="G4-1.png" width="2688" height="1512">
+    <box label="bus" occluded="0" z_order="0" xtl="1348.89" ytl="628.91" xbr="1759.92" ybr="943.37">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="882.41" ytl="773.92" xbr="1037.36" ybr="904.27">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1040.62" ytl="769.03" xbr="1162.95" ybr="876.57">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1156.43" ytl="772.29" xbr="1280.39" ybr="879.83">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1994.8" ytl="782.07" xbr="2138.33" ybr="1037.87">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="2301.44" ytl="785.33" xbr="2461.28" ybr="936.85">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="2469.44" ytl="785.33" xbr="2624.39" ybr="961.29">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="16" name="G4-2.png" width="2688" height="1512">
+    <box label="bus" occluded="0" z_order="0" xtl="874.25" ytl="705.49" xbr="1252.66" ybr="977.59">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1286.91" ytl="830.95" xbr="1433.71" ybr="964.55">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="1381.51" ytl="821.17" xbr="1484.27" ybr="946.63">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1466.33" ytl="822.8" xbr="1611.5" ybr="974.33">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="2035.57" ytl="827.69" xbr="2156.27" ybr="1076.97">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1649.01" ytl="843.98" xbr="1719.15" ybr="967.81">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1761.55" ytl="840.72" xbr="1862.68" ybr="990.62">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="17" name="G4-3.png" width="2688" height="1512">
+    <box label="bus" occluded="0" z_order="0" xtl="1314.64" ytl="684.31" xbr="1560.93" ybr="953.15">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="923.18" ytl="822.8" xbr="1159.69" ybr="971.07">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1138.49" ytl="821.17" xbr="1280.39" ybr="928.71">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="2087.77" ytl="814.66" xbr="2205.2" ybr="1067.2">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1580.5" ytl="814.66" xbr="1645.75" ybr="928.71">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1649.01" ytl="811.4" xbr="1735.46" ybr="977.59">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1772.97" ytl="813.03" xbr="1903.46" ybr="1039.5">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="18" name="G4-4.png" width="2688" height="1512">
+    <box label="bus" occluded="0" z_order="0" xtl="1288.54" ytl="674.53" xbr="1600.08" ybr="936.85">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="893.83" ytl="803.25" xbr="1071.61" ybr="917.3">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1110.76" ytl="788.59" xbr="1254.29" ybr="922.19">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="2381.36" ytl="769.03" xbr="2608.08" ybr="1212.21">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1706.1" ytl="798.36" xbr="1808.85" ybr="979.22">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1885.51" ytl="796.73" xbr="2035.57" ybr="1046.02">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="19" name="G4-5.png" width="2688" height="1512">
+    <box label="bus" occluded="0" z_order="0" xtl="1283.65" ytl="679.42" xbr="1598.45" ybr="925.45">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="751.92" ytl="791.84" xbr="990.06" ybr="925.45">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="994.95" ytl="777.18" xbr="1202.1" ybr="936.85">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="683.42" ytl="775.55" xbr="779.65" ybr="866.79">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="2084.5" ytl="772.29" xbr="2234.56" ybr="1112.82">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1691.42" ytl="795.1" xbr="1782.76" ybr="946.63">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1800.7" ytl="780.44" xbr="1986.64" ybr="1044.39">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="20" name="G5-1.png" width="2688" height="1512">
+    <box label="bus" occluded="0" z_order="0" xtl="1332.58" ytl="488.79" xbr="1479.38" ybr="672.91">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="bus" occluded="1" z_order="0" xtl="1469.59" ytl="488.79" xbr="1595.18" ybr="650.09">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="bus" occluded="0" z_order="0" xtl="1582.14" ytl="498.57" xbr="1872.47" ybr="746.22">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="0.0" ytl="764.15" xbr="220.19" ybr="1010.17">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="836.74" ytl="576.78" xbr="1027.57" ybr="731.56">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="880.78" ytl="705.49" xbr="1153.17" ybr="907.53">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="1073.24" ytl="594.7" xbr="1228.19" ybr="734.82">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="1079.77" ytl="677.79" xbr="1277.13" ybr="827.69">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1282.02" ytl="674.53" xbr="1500.58" ybr="861.91">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1146.64" ytl="799.99" xbr="1516.89" ybr="1168.22">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1782.76" ytl="739.71" xbr="2136.7" ybr="1006.91">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="2162.8" ytl="945.0" xbr="2688.0" ybr="1337.66">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="538.25" ytl="685.94" xbr="637.75" ybr="837.47">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="662.21" ytl="681.05" xbr="747.03" ybr="829.32">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="750.29" ytl="677.79" xbr="835.11" ybr="837.47">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="130.49" ytl="770.66" xbr="277.28" ybr="1098.16">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="572.5" ytl="915.67" xbr="774.76" ybr="1231.76">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1016.16" ytl="786.96" xbr="1159.69" ybr="1111.19">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1542.99" ytl="814.66" xbr="1719.15" ybr="1179.62">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1893.67" ytl="943.37" xbr="2141.59" ybr="1238.28">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="2188.89" ytl="788.59" xbr="2324.27" ybr="1013.43">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="21" name="G5-2.png" width="2688" height="1512">
+    <box label="bus" occluded="0" z_order="0" xtl="916.66" ytl="537.67" xbr="1171.11" ybr="765.78">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="bus" occluded="1" z_order="0" xtl="1161.32" ytl="550.71" xbr="1293.44" ybr="741.34">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="bus" occluded="1" z_order="0" xtl="1288.54" ytl="558.85" xbr="1383.15" ybr="697.34">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="bus" occluded="0" z_order="0" xtl="1538.1" ytl="558.85" xbr="1712.62" ybr="716.9">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1125.44" ytl="659.87" xbr="1290.17" ybr="814.66">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1485.9" ytl="707.12" xbr="1746.87" ybr="936.85">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="1735.46" ytl="653.35" xbr="1923.03" ybr="809.77">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1761.55" ytl="692.46" xbr="2128.54" ybr="928.71">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="394.72" ytl="697.34" xbr="463.22" ybr="909.16">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="500.74" ytl="692.46" xbr="575.77" ybr="905.9">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="577.4" ytl="689.2" xbr="655.69" ybr="878.2">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="642.64" ytl="697.34" xbr="719.3" ybr="876.57">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="688.31" ytl="679.42" xbr="807.38" ybr="912.41">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="897.09" ytl="676.16" xbr="1001.48" ybr="897.75">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1136.85" ytl="676.16" xbr="1259.18" ybr="941.74">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1280.39" ytl="674.53" xbr="1378.25" ybr="993.88">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1379.88" ytl="669.65" xbr="1476.12" ybr="920.56">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1591.92" ytl="710.38" xbr="1755.03" ybr="1039.5">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1789.28" ytl="715.27" xbr="1993.17" ybr="1184.51">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="2017.63" ytl="713.64" xbr="2206.83" ybr="1063.94">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="2218.25" ytl="708.75" xbr="2404.19" ybr="1052.53">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="2462.91" ytl="729.93" xbr="2688.0" ybr="1142.15">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+  </image>
+  <image id="22" name="G5-3.png" width="2688" height="1512">
+    <box label="bus" occluded="0" z_order="0" xtl="963.96" ytl="607.73" xbr="1267.34" ybr="863.53">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="bus" occluded="0" z_order="0" xtl="1652.27" ytl="609.36" xbr="2086.14" ybr="861.91">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="bus" occluded="1" z_order="0" xtl="1464.7" ytl="672.91" xbr="1572.35" ybr="785.33">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="701.36" ytl="741.34" xbr="910.14" ybr="912.41">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1251.03" ytl="716.9" xbr="1425.55" ybr="917.3">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="1551.15" ytl="733.19" xbr="1786.02" ybr="920.56">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1663.69" ytl="733.19" xbr="2071.46" ybr="1039.5">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="0.0" ytl="762.52" xbr="137.01" ybr="1036.24">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="334.37" ytl="738.08" xbr="415.92" ybr="920.56">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="433.86" ytl="734.82" xbr="518.68" ybr="920.56">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="523.57" ytl="734.82" xbr="610.02" ybr="920.56">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="771.5" ytl="736.45" xbr="864.47" ybr="915.67">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="944.39" ytl="738.08" xbr="1053.67" ybr="938.48">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1352.16" ytl="734.82" xbr="1454.91" ybr="993.88">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1454.91" ytl="733.19" xbr="1567.46" ybr="985.73">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1803.96" ytl="739.71" xbr="2038.83" ybr="1161.7">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="2099.18" ytl="738.08" xbr="2170.95" ybr="902.64">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="2177.48" ytl="736.45" xbr="2252.5" ybr="907.53">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="2234.56" ytl="728.3" xbr="2409.09" ybr="1036.24">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="2440.08" ytl="729.93" xbr="2688.0" ybr="1332.78">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+  </image>
+  <image id="23" name="G5-4.png" width="2688" height="1512">
+    <box label="bus" occluded="0" z_order="0" xtl="1388.04" ytl="593.07" xbr="1852.89" ybr="928.71">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="864.47" ytl="759.26" xbr="1091.18" ybr="958.03">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="1060.19" ytl="756.0" xbr="1221.67" ybr="904.27">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1200.47" ytl="728.3" xbr="1360.31" ybr="909.16">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="344.16" ytl="749.48" xbr="411.03" ybr="933.59">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="450.17" ytl="749.48" xbr="520.31" ybr="920.56">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="543.15" ytl="749.48" xbr="616.54" ybr="928.71">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="623.07" ytl="747.85" xbr="701.36" ybr="928.71">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="536.62" ytl="760.89" xbr="704.62" ybr="1062.31">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1283.65" ytl="751.11" xbr="1381.51" ybr="990.62">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1366.83" ytl="747.85" xbr="1454.91" ybr="966.18">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1451.65" ytl="747.85" xbr="1557.67" ybr="979.22">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1616.39" ytl="739.71" xbr="1892.04" ybr="1182.88">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="1916.5" ytl="742.97" xbr="2030.68" ybr="961.29">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="2126.91" ytl="756.0" xbr="2348.74" ybr="1114.45">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="2462.91" ytl="769.03" xbr="2688.0" ybr="1174.73">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+  </image>
+  <image id="24" name="G5-5.png" width="2688" height="1512">
+    <box label="bus" occluded="0" z_order="0" xtl="1482.64" ytl="560.48" xbr="1901.83" ybr="892.86">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="908.5" ytl="718.53" xbr="1109.13" ybr="855.39">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1107.5" ytl="708.75" xbr="1282.02" ybr="853.76">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="1288.54" ytl="705.49" xbr="1484.27" ybr="873.31">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="2004.58" ytl="752.74" xbr="2330.8" ybr="949.89">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="0" z_order="0" xtl="2444.97" ytl="738.08" xbr="2688.0" ybr="984.1">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="562.72" ytl="729.93" xbr="650.8" ybr="949.89">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="652.43" ytl="731.56" xbr="743.77" ybr="953.15">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="835.11" ytl="723.41" xbr="932.97" ybr="949.89">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="769.86" ytl="725.04" xbr="911.77" ybr="946.63">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1112.39" ytl="723.41" xbr="1213.51" ybr="907.53">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="965.59" ytl="718.53" xbr="1109.13" ybr="1046.02">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1357.05" ytl="721.78" xbr="1464.7" ybr="961.29">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1450.02" ytl="715.27" xbr="1562.56" ybr="995.51">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1639.22" ytl="721.78" xbr="1786.02" ybr="977.59">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="1807.22" ytl="721.78" xbr="1955.65" ybr="1047.65">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="2149.75" ytl="725.04" xbr="2350.37" ybr="1104.67">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="2343.84" ytl="728.3" xbr="2492.27" ybr="1116.08">
+      <attribute name="source">fixed</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+</annotations>
